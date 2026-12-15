@@ -1,5 +1,25 @@
-# Image-Sentiment-Classification
-The contents includes more than 20000 pictures with human faces in different emotion. The main objective is to differentiate those emotions using convolutional neural network. Seven categories are included, and all pictures are pre-labeled.
-In this task, VGG-net and ResNet are both used to deal the problem. This task is also run on Colab platform, and all the data and model can be saved on google drive.
-#
-All the picture will be processed by ParseData.ipnb first. This step will do feature scaling and normalization to rescale the pixcels, and these data will be stored as datafrme for further analysis. The training process comes in. Both VGG and ResNet will read the dataframe mentioned earlier, train the model with thoes data, and save the model.
+# Image Sentiment Classification
+
+Recognizing seven facial emotions in grayscale photos with convolutional neural networks.
+
+## Overview
+
+- **Data:** more than 20,000 pre-labeled 48×48 grayscale face images in 7 emotion classes.
+- **Models:** a VGG-style CNN and a ResNet-style CNN, both written in TensorFlow.
+- **Platform:** trained on Google Colab, with data and models saved to Google Drive.
+
+## Notebooks
+
+| Notebook | What it does |
+| --- | --- |
+| `ParseData.ipynb` | Reads `train.csv` and `test.csv`, scales and normalizes the pixels, and saves them as DataFrames |
+| `VGGnet.ipynb` | Trains and evaluates the VGG-style network |
+| `ResNet.ipynb` | Trains and evaluates the ResNet-style network with residual blocks |
+
+## How to run
+
+1. Open the notebooks in Google Colab and mount your Google Drive.
+2. Put `train.csv` and `test.csv` in the Drive folder the notebooks point to.
+3. Run `ParseData.ipynb` first, then either model notebook.
+
+The dataset itself isn't included in this repository.
