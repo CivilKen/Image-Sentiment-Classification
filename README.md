@@ -23,3 +23,7 @@ Recognizing seven facial emotions in grayscale photos with convolutional neural 
 3. Run `ParseData.ipynb` first, then either model notebook.
 
 The dataset itself isn't included in this repository.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md). Branch, commit and pull request rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
